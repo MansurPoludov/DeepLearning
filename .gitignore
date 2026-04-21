@@ -1,0 +1,9 @@
+*.h5
+*.pt
+*.pth
+*.mp4
+*.zip
+*.csv
+*.exe
+__pycache__/
+.env
